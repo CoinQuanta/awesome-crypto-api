@@ -45,6 +45,7 @@ Cryptocurrency general data
 
 `Delta <https://delta.app/en/api>`_ Real-time pricing API.
 
+`DropsTab <https://dropstab.com/products/commercial-api>`_ Provides comprehensive crypto market data, including information on cryptocurrencies, investors, venture capital, token unlocks, and funding rounds
 
 Sentiment data APIs
 -------------------
