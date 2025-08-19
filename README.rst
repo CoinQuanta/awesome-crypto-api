@@ -3,6 +3,8 @@ Awesome Cryptocurrency API
 
 Cryptocurrency general data
 ---------------------------
+`NOWNodes <https://nownodes.io/market-data>`_ - NOWNodes provides access to live data for more than 9,000 cryptocurrencies and 90 fiat assets. It includes price, volume and market cap.
+
 `Coinpaprika <https://api.coinpaprika.com/>`_ Provides extensive data for free. 
 
 `CoinAPI <https://www.coinapi.io/>`_ – Advertises itself as a "one-stop solutin market data provider for cryptocurrency markets."
