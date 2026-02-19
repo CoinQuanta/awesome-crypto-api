@@ -63,3 +63,7 @@ Sentiment data APIs
 `Daneel <https://daneel.io/>`_ Provides market news, trending news, volume news, hot news, global sentiment, market sentiment, gainers and losers and more.
 
 
+
+Portfolio & Multi-chain APIs
+----------------------------
+`Octav <https://octav.fi/api>`_ Multi-chain crypto portfolio tracking API. Track wallet holdings, DeFi protocol positions, transaction history, and token analytics across 20+ blockchains.
