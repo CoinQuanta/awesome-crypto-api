@@ -45,6 +45,8 @@ Cryptocurrency general data
 
 `Delta <https://delta.app/en/api>`_ Real-time pricing API.
 
+`CryptoDataAPI <https://cryptodataapi.com/>`_ Real-time crypto market data API with 100+ endpoints. Market health scores, derivatives, funding rates, ETF flows, cycle indicators, sentiment, and macro data. Built for AI agents.
+
 
 Sentiment data APIs
 -------------------
