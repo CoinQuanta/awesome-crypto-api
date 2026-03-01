@@ -3,7 +3,9 @@ Awesome Cryptocurrency API
 
 Cryptocurrency general data
 ---------------------------
-`Coinpaprika <https://api.coinpaprika.com/>`_ Provides extensive data for free. 
+`Agent Gateway Crypto API <https://agent-gateway-kappa.vercel.app>`_ Free REST API for real-time prices of BTC, ETH, SOL, and 150+ cryptocurrencies. Simple GET endpoints — no complex POST body required. 100 free requests/day, no signup. Also provides Hyperliquid DEX data: 275+ perpetual futures prices, orderbooks, OHLCV candles, and funding rates.
+
+`Coinpaprika <https://api.coinpaprika.com/>`_ Provides extensive data for free.
 
 `CoinAPI <https://www.coinapi.io/>`_ – Advertises itself as a "one-stop solutin market data provider for cryptocurrency markets."
 
