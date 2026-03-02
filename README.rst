@@ -45,6 +45,10 @@ Cryptocurrency general data
 
 `Delta <https://delta.app/en/api>`_ Real-time pricing API.
 
+`Frostbyte Wallet API <https://frostbyte-landing.vercel.app>`_ Multi-chain HD wallet API with cross-chain swaps. 9 chains (Ethereum, Base, Arbitrum, Optimism, Polygon, BSC, Avalanche, Solana, Bitcoin). REST API with OpenAPI spec.
+
+`Crypto Feeds API <https://agent-gateway-kappa.vercel.app>`_ Real-time cryptocurrency price feeds via Agent Gateway. Covers major tokens and trading pairs. Free tier with 50 requests/day.
+
 
 Sentiment data APIs
 -------------------
