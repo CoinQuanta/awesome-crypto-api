@@ -45,6 +45,8 @@ Cryptocurrency general data
 
 `Delta <https://delta.app/en/api>`_ Real-time pricing API.
 
+`Satoshi API <https://bitcoinsapi.com/>`_ Free, open-source REST API for Bitcoin Core nodes with 40 endpoints covering fees, mempool, blocks, mining and network data. `Source <https://github.com/Bortlesboat/bitcoin-api>`_
+
 
 Sentiment data APIs
 -------------------
