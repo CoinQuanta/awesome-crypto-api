@@ -45,6 +45,8 @@ Cryptocurrency general data
 
 `Delta <https://delta.app/en/api>`_ Real-time pricing API.
 
+`Satoshi API <https://bitcoinsapi.com>`_ Open-source Bitcoin REST API with fee intelligence, 82 endpoints, and MCP integration for AI agents. Self-hostable via ``pip install satoshi-api``. `GitHub <https://github.com/Bortlesboat/bitcoin-api>`_
+
 
 Sentiment data APIs
 -------------------
