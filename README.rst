@@ -7,6 +7,8 @@ Cryptocurrency general data
 
 `CoinAPI <https://www.coinapi.io/>`_ – Advertises itself as a "one-stop solutin market data provider for cryptocurrency markets."
 
+`DexPaprika <https://api.dexpaprika.com/>`_ Free DEX and DeFi data API covering all pools, tokens, trades, and OHLCV across all chains. No API key required, no rate limits.
+
 `CryptoCompare <https://min-api.cryptocompare.com/>`_ "The ultimate API solution."
 
 `CoinMarketCap <https://coinmarketcap.com/api/>`_ Live price streaming, whitepaper search, charts snapshot and more.
