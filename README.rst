@@ -63,3 +63,7 @@ Sentiment data APIs
 `Daneel <https://daneel.io/>`_ Provides market news, trending news, volume news, hot news, global sentiment, market sentiment, gainers and losers and more.
 
 
+
+AI & Crypto Payment APIs
+-------------------
+`Arch Tools <https://archtools.dev>`_ The first x402 API hub — 58+ AI tools for search, scraping, analysis, and generation with native Coinbase x402 crypto payments on 15+ chains. MCP compatible. `Docs <https://archtools.dev/docs>`_ | `Directory <https://archtools.dev/directory>`_ | `GitHub <https://github.com/Deesmo/Arch-AI-Tools>`_
