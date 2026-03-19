@@ -63,3 +63,8 @@ Sentiment data APIs
 `Daneel <https://daneel.io/>`_ Provides market news, trending news, volume news, hot news, global sentiment, market sentiment, gainers and losers and more.
 
 
+
+
+Multi-chain analytics APIs
+--------------------------
+`EruditePay <https://bridge.eruditepay.com>`_ 352 blockchain analytics endpoints across Base, Tron, BTC, XRP, and Kaspa. Token prices, whale tracking, DeFi analytics, gas forecasting, NFT data, and security scanning. Pay-per-call with x402 micropayments (USDC/USDT).
