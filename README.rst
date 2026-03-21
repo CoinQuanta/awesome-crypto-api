@@ -45,6 +45,8 @@ Cryptocurrency general data
 
 `Delta <https://delta.app/en/api>`_ Real-time pricing API.
 
+`FlashArb <https://github.com/JacobMazelin/flasharb-api>`_ Real-time DEX arbitrage opportunities on Base L2. Free tier available. `$10 lifetime API access <https://buy.stripe.com/aFa00j3S3bFY7sK2Tl7AI0e>`_.
+
 
 Sentiment data APIs
 -------------------
