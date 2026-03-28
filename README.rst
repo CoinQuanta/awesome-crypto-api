@@ -45,6 +45,8 @@ Cryptocurrency general data
 
 `Delta <https://delta.app/en/api>`_ Real-time pricing API.
 
+`Coinnect <https://coinnect.bot/docs>`_ Open money transfer routing API -- finds the cheapest path across fiat, crypto, and P2P networks using Dijkstra over 29K+ live edges.
+
 
 Sentiment data APIs
 -------------------
