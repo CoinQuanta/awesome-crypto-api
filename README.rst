@@ -63,3 +63,8 @@ Sentiment data APIs
 `Daneel <https://daneel.io/>`_ Provides market news, trending news, volume news, hot news, global sentiment, market sentiment, gainers and losers and more.
 
 
+
+
+Prediction market data APIs
+----------------------------
+`PredScope <https://predscope.com/>`_ Free prediction market tracker and analytics platform. Tracks 1,200+ Polymarket events with real-time odds and analysis. Provides a free REST API with no authentication required (`API docs <https://predscope.com/api/>`_, `JSON endpoint <https://predscope.com/api/markets.json>`_).
