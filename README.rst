@@ -62,4 +62,6 @@ Sentiment data APIs
 
 `Daneel <https://daneel.io/>`_ Provides market news, trending news, volume news, hot news, global sentiment, market sentiment, gainers and losers and more.
 
+`Microverse Systems <https://microversesystems.com>`_ Free real-time L2 order books from 21 exchanges via unified WebSocket API. C++ low-latency infrastructure, no API key required. `Docs <https://microversesystems.com/docs>`_ | `Dashboard <https://data.microversesystems.com>`_
+
 
