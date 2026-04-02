@@ -37,6 +37,8 @@ Cryptocurrency general data
 
 `CoinCap <https://docs.coincap.io/>`_ Real-time pricing and market activity API.
 
+`CoinStats <https://coinstats.app/api-docs/>`_ Unified crypto data API for wallets, markets, DeFi, portfolios, NFTs, news, and exchange data across 120+ blockchains.
+
 `BitDataset <https://bitdataset.com/api/>`_ Provides cryptocurrency trade/quote/order book historical data.
 
 `Zloadr <https://www.zloadr.com/cryptocurrency-api/cryptocurrency-data-api.php>`_ Paid plans provide due diligence scoring, real time news and historical data up to 5 years.
@@ -61,5 +63,4 @@ Sentiment data APIs
 `CryptoQokka <https://cryptoqokka.com/developer>`_ Market sentiment overview, price and sentiment charts, news with analysis, raw data and more.
 
 `Daneel <https://daneel.io/>`_ Provides market news, trending news, volume news, hot news, global sentiment, market sentiment, gainers and losers and more.
-
 
