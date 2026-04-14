@@ -45,6 +45,8 @@ Cryptocurrency general data
 
 `Delta <https://delta.app/en/api>`_ Real-time pricing API.
 
+`Microverse Systems <https://microversesystems.com>`_ Free real-time L2 order books from 21 exchanges via unified WebSocket API. C++ low-latency infrastructure, no API key required. `Docs <https://microversesystems.com/docs>`_ | `Dashboard <https://data.microversesystems.com>`_
+
 
 Sentiment data APIs
 -------------------
