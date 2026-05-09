@@ -37,6 +37,9 @@ Cryptocurrency general data
 
 `CoinCap <https://docs.coincap.io/>`_ Real-time pricing and market activity API.
 
+`EventTrader <https://cymetica.com/openapi.json>`_ AI-native crypto exchange API with 200+ trading pairs, CLOB orderbook, real-time WebSocket feeds, and on-chain settlement on Base L2.
+
+
 `BitDataset <https://bitdataset.com/api/>`_ Provides cryptocurrency trade/quote/order book historical data.
 
 `Zloadr <https://www.zloadr.com/cryptocurrency-api/cryptocurrency-data-api.php>`_ Paid plans provide due diligence scoring, real time news and historical data up to 5 years.
