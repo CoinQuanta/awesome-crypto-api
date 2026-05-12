@@ -33,6 +33,8 @@ Cryptocurrency general data
 
 `Coinscious <https://coinscious.io/>`_ Claims to be the "The Most Accurate Cryptocurrency Market Data API."
 
+`PumpFunData <https://pumpfundata.com/>`_ Historical Pump.fun and PumpSwap AMM trading data. Hourly Parquet files with swaps, token creations, and liquidity events via REST API.
+
 `Coindar <https://coindar.org/en/api/>`_ Provides an API for fetching events.
 
 `CoinCap <https://docs.coincap.io/>`_ Real-time pricing and market activity API.
