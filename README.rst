@@ -45,6 +45,8 @@ Cryptocurrency general data
 
 `Delta <https://delta.app/en/api>`_ Real-time pricing API.
 
+`Sharpe <https://www.sharpe.ai/docs/api-reference>`_ Provides REST and OpenAPI access to crypto funding rates, futures, options, arbitrage, narratives, news, and exchange-listings data.
+
 
 Sentiment data APIs
 -------------------
@@ -61,5 +63,4 @@ Sentiment data APIs
 `CryptoQokka <https://cryptoqokka.com/developer>`_ Market sentiment overview, price and sentiment charts, news with analysis, raw data and more.
 
 `Daneel <https://daneel.io/>`_ Provides market news, trending news, volume news, hot news, global sentiment, market sentiment, gainers and losers and more.
-
 
