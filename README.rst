@@ -45,6 +45,8 @@ Cryptocurrency general data
 
 `Delta <https://delta.app/en/api>`_ Real-time pricing API.
 
+`Codex <https://www.codex.io/>`_ GraphQL API with real-time and historical prices, charts, wallet balances and liquidity data for 70M+ tokens across 80+ networks, delivered via queries, websocket subscriptions and webhooks.
+
 
 Sentiment data APIs
 -------------------
