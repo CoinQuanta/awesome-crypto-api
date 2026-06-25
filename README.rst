@@ -46,6 +46,11 @@ Cryptocurrency general data
 `Delta <https://delta.app/en/api>`_ Real-time pricing API.
 
 
+On-chain application APIs
+-------------------------
+`Block Lottos <https://blocklottos.com/openapi.json>`_ Public OpenAPI for Polygon and Base lottery jackpot data, draw history, ad sizes, and wallet-signed ticket transaction builders.
+
+
 Sentiment data APIs
 -------------------
 `Santiment <https://santiment.net/>`_ 1200+ assets tracked, claims to have the "most accurate updates on daily crypto trends."
@@ -61,5 +66,4 @@ Sentiment data APIs
 `CryptoQokka <https://cryptoqokka.com/developer>`_ Market sentiment overview, price and sentiment charts, news with analysis, raw data and more.
 
 `Daneel <https://daneel.io/>`_ Provides market news, trending news, volume news, hot news, global sentiment, market sentiment, gainers and losers and more.
-
 
