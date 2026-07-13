@@ -45,7 +45,7 @@ Cryptocurrency general data
 
 `Delta <https://delta.app/en/api>`_ Real-time pricing API.
 
-`AIServices <https://api.aiservices.to>`_ 21 crypto intelligence endpoints (prices, DeFi yields, indicators, predictions, trending). Native x402 micropayments on Base. MCP-compatible for AI agent integration.
+`AgentServices <https://agentservices.to>`_ 21 crypto intelligence endpoints (prices, DeFi yields, indicators, predictions, trending). Native x402 micropayments on Base. MCP-compatible for AI agent integration.
 
 
 Sentiment data APIs
