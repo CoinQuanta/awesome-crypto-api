@@ -61,5 +61,7 @@ Sentiment data APIs
 `CryptoQokka <https://cryptoqokka.com/developer>`_ Market sentiment overview, price and sentiment charts, news with analysis, raw data and more.
 
 `Daneel <https://daneel.io/>`_ Provides market news, trending news, volume news, hot news, global sentiment, market sentiment, gainers and losers and more.
-
+Benchmarks & Comparison Tools
+------------------------------
+`OpenChainBench <https://openchainbench.com>`_ Open-source benchmarks comparing crypto data API providers: price feed latency (head lag), token metadata coverage, DEX data quality, wallet indexing freshness across 20+ chains. CC BY 4.0 data.
 
