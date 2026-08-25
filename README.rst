@@ -44,6 +44,7 @@ Cryptocurrency general data
 `DataLight <https://docs.datalight.me/public-api/welcome>`_ Extensive amount of coins, allows you to fetch it all in one HTTP request.
 
 `Delta <https://delta.app/en/api>`_ Real-time pricing API.
+`CoinRebate <https://www.coinrebate.vip/api-docs.html>`_ Free REST API for live trading fees and rebate comparison across 6 exchanges (Binance, OKX, Bybit, Bitget, Gate, Hyperliquid), with per-country compliance filtering and a TradFi perpetuals catalog. OpenAPI spec available; no key required.
 
 
 Sentiment data APIs
