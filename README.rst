@@ -46,6 +46,11 @@ Cryptocurrency general data
 `Delta <https://delta.app/en/api>`_ Real-time pricing API.
 
 
+AI & LLM APIs (x402-settled)
+----------------------------
+`Cyrus Relay <https://github.com/ghassan-gaidi/cyrus-relay>`_ - OpenAI-compatible LLM API priced per request in USDC via the x402 protocol. Supports Base, Arbitrum, and Polygon. MIT reference implementation with a public gateway and Telegram bot (@hetsvdbot). `Release v1.0 <https://github.com/ghassan-gaidi/cyrus-relay/releases/tag/v1.0-paid-bot>`_.
+
+
 Sentiment data APIs
 -------------------
 `Santiment <https://santiment.net/>`_ 1200+ assets tracked, claims to have the "most accurate updates on daily crypto trends."
