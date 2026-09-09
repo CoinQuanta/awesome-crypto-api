@@ -45,6 +45,8 @@ Cryptocurrency general data
 
 `Delta <https://delta.app/en/api>`_ Real-time pricing API.
 
+`SnowSignals TrendVane <https://snowsignals.io/>`_ Multi-timeframe market-phase (regime) classification: 12 phase states per currency and timeframe (closed-bar and intra-bar), plus a BTC-derived resolution model of how each phase historically resolves (successor-transition probabilities, trend-continuation, MFE/MAE, each with its sample count). Reports state, not trade signals. Free no-auth metadata and resolution stats; metered live reads.
+
 
 Sentiment data APIs
 -------------------
