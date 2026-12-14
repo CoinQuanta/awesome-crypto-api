@@ -45,6 +45,8 @@ Cryptocurrency general data
 
 `Delta <https://delta.app/en/api>`_ Real-time pricing API.
 
+`MyCryptoSignal <https://mycryptosignal.com/api/>`_ Crypto market data: one deterministic daily direction per tracked coin (Rising/Falling/Steady/Choppy), prices on a 30-minute schedule, attributed news, and real per-token on-chain data — free tier with a keyless demo (no signup).
+
 
 Sentiment data APIs
 -------------------
