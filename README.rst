@@ -3,7 +3,9 @@ Awesome Cryptocurrency API
 
 Cryptocurrency general data
 ---------------------------
-`Coinpaprika <https://api.coinpaprika.com/>`_ Provides extensive data for free. 
+`Coinpaprika <https://api.coinpaprika.com/>`_ Provides extensive data for free.
+
+`Lanova <https://lanovacrypto.com/api/>`_ Free read-only JSON API for new-coin safety scanner data with PASS / VETOED / NOT CHECKED verdicts; web checker at https://lanovacrypto.com/check/ . Safety information only, no profit promises. 
 
 `CoinAPI <https://www.coinapi.io/>`_ – Advertises itself as a "one-stop solutin market data provider for cryptocurrency markets."
 
