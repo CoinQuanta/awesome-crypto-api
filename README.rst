@@ -1,6 +1,16 @@
 Awesome Cryptocurrency API
 ==========================
 
+Research tools
+--------------
+Interested in the markets? Use our two quantitative research tools to discover alternatives that have outperformed your holdings, from crypto ETFs to stocks and funds across the broader market.
+
+* `Better Than SPY <https://betterthanspy.com/>`_ – Find stocks and ETFs that beat SPY or your own benchmark across multiple time periods. Start with `crypto ETFs <https://betterthanspy.com/themes/crypto-etfs>`_.
+* `EasyCompare <https://easycompare.io/>`_ – Compare your holdings side by side. See how returns and drawdowns change when you switch from the past year to a longer time frame.
+
+`OpenChainBench <https://openchainbench.com/>`_ – Compare crypto infrastructure using public benchmarks such as bridge latency.
+
+
 Cryptocurrency general data
 ---------------------------
 `Coinpaprika <https://api.coinpaprika.com/>`_ Provides extensive data for free. 
@@ -85,13 +95,3 @@ Sentiment data APIs
 `Daneel <https://daneel.io/>`_ Provides market news, trending news, volume news, hot news, global sentiment, market sentiment, gainers and losers and more.
 
 `MyCryptoSignal <https://mycryptosignal.com/api/>`_ – Retrieve coin prices, news and the provider's daily direction labels.
-
-
-Research tools
---------------
-`OpenChainBench <https://openchainbench.com/>`_ – Compare crypto infrastructure using public benchmarks such as bridge latency.
-
-For readers comparing crypto exposure through listed securities, the maintainer also builds two browser tools:
-
-* `Better Than SPY <https://betterthanspy.com/themes/crypto-etfs>`_ – See how crypto ETFs performed against the S&P 500 ETF (SPY) and compare their drawdowns.
-* `EasyCompare <https://easycompare.io/>`_ – Chart your own group of tickers, such as a bitcoin ETF, a mining stock and SPY, over the same period.
