@@ -1,6 +1,16 @@
 Awesome Cryptocurrency API
 ==========================
 
+Research tools
+--------------
+Interested in the markets? Use our two quantitative research tools to discover alternatives that have outperformed your holdings, from crypto ETFs to stocks and funds across the broader market.
+
+* `Better Than SPY <https://betterthanspy.com/>`_ – Find stocks and ETFs that beat SPY or your own benchmark across multiple time periods. Start with `crypto ETFs <https://betterthanspy.com/themes/crypto-etfs>`_.
+* `EasyCompare <https://easycompare.io/>`_ – Compare your holdings side by side. See how returns and drawdowns change when you switch from the past year to a longer time frame.
+
+`OpenChainBench <https://openchainbench.com/>`_ – Compare crypto infrastructure using public benchmarks such as bridge latency.
+
+
 Cryptocurrency general data
 ---------------------------
 `Coinpaprika <https://api.coinpaprika.com/>`_ Provides extensive data for free. 
@@ -45,6 +55,28 @@ Cryptocurrency general data
 
 `Delta <https://delta.app/en/api>`_ Real-time pricing API.
 
+`DropsTab <https://dropstab.com/products/commercial-api>`_ – Look up token unlock schedules, funding rounds and investors.
+
+`NOWNodes <https://nownodes.io/market-data>`_ – Retrieve current and historical prices, trading volume and market capitalization.
+
+`Codex <https://docs.codex.io/>`_ – Query token prices, charts and on-chain transactions with GraphQL.
+
+`PumpFunData <https://pumpfundata.com/>`_ – Download hourly Parquet files of historical Pump.fun trades.
+
+
+Market structure and derivatives
+--------------------------------
+`Sharpe <https://docs.sharpe.ai/api-reference>`_ – Retrieve perpetual futures funding rates and compare them across exchanges.
+
+`DepthSignal <https://depthsignal.io/docs>`_ – Query order book metrics for a trading pair by exchange or across exchanges.
+
+`CryptoDataAPI <https://cryptodataapi.com/api/docs>`_ – Track derivatives data such as funding rates and open interest.
+
+
+Portfolio data
+--------------
+`Octav <https://docs.octav.fi/>`_ – Look up wallet holdings and DeFi positions, including staking and liquidity pools.
+
 
 Sentiment data APIs
 -------------------
@@ -62,4 +94,4 @@ Sentiment data APIs
 
 `Daneel <https://daneel.io/>`_ Provides market news, trending news, volume news, hot news, global sentiment, market sentiment, gainers and losers and more.
 
-
+`MyCryptoSignal <https://mycryptosignal.com/api/>`_ – Retrieve coin prices, news and the provider's daily direction labels.
