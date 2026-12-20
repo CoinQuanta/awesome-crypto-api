@@ -1,5 +1,5 @@
-Awesome Cryptocurrency API
-==========================
+Awesome Cryptocurrency APIs & Market Research Tools
+===================================================
 
 Research tools
 --------------
