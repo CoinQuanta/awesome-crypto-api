@@ -45,6 +45,28 @@ Cryptocurrency general data
 
 `Delta <https://delta.app/en/api>`_ Real-time pricing API.
 
+`DropsTab <https://dropstab.com/products/commercial-api>`_ – Look up token unlock schedules, funding rounds and investors.
+
+`NOWNodes <https://nownodes.io/market-data>`_ – Retrieve current and historical prices, trading volume and market capitalization.
+
+`Codex <https://docs.codex.io/>`_ – Query token prices, charts and on-chain transactions with GraphQL.
+
+`PumpFunData <https://pumpfundata.com/>`_ – Download hourly Parquet files of historical Pump.fun trades.
+
+
+Market structure and derivatives
+--------------------------------
+`Sharpe <https://docs.sharpe.ai/api-reference>`_ – Retrieve perpetual futures funding rates and compare them across exchanges.
+
+`DepthSignal <https://depthsignal.io/docs>`_ – Query order book metrics for a trading pair by exchange or across exchanges.
+
+`CryptoDataAPI <https://cryptodataapi.com/api/docs>`_ – Track derivatives data such as funding rates and open interest.
+
+
+Portfolio data
+--------------
+`Octav <https://docs.octav.fi/>`_ – Look up wallet holdings and DeFi positions, including staking and liquidity pools.
+
 
 Sentiment data APIs
 -------------------
@@ -62,4 +84,14 @@ Sentiment data APIs
 
 `Daneel <https://daneel.io/>`_ Provides market news, trending news, volume news, hot news, global sentiment, market sentiment, gainers and losers and more.
 
+`MyCryptoSignal <https://mycryptosignal.com/api/>`_ – Retrieve coin prices, news and the provider's daily direction labels.
 
+
+Research tools
+--------------
+`OpenChainBench <https://openchainbench.com/>`_ – Compare crypto infrastructure using public benchmarks such as bridge latency.
+
+For readers comparing crypto exposure through listed securities, the maintainer also builds two browser tools:
+
+* `Better Than SPY <https://betterthanspy.com/themes/crypto-etfs>`_ – See how crypto ETFs performed against the S&P 500 ETF (SPY) and compare their drawdowns.
+* `EasyCompare <https://easycompare.io/>`_ – Chart your own group of tickers, such as a bitcoin ETF, a mining stock and SPY, over the same period.
