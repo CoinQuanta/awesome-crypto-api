@@ -8,6 +8,8 @@ Interested in the markets? Use our two quantitative research tools to discover a
 * `Better Than SPY <https://betterthanspy.com/>`_ – Find stocks and ETFs that beat SPY or your own benchmark across multiple time periods. Start with `crypto ETFs <https://betterthanspy.com/themes/crypto-etfs>`_.
 * `EasyCompare <https://easycompare.io/>`_ – Compare your holdings side by side. See how returns and drawdowns change when you switch from the past year to a longer time frame.
 
+`Awesome Quant Investing <https://github.com/RelativeInvesting/awesome-quant-investing>`_ – A directory of 66 tools for market data APIs, investment comparisons, portfolio backtesting and factor research.
+
 `OpenChainBench <https://openchainbench.com/>`_ – Compare crypto infrastructure using public benchmarks such as bridge latency.
 
 
