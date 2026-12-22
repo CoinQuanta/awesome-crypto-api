@@ -45,6 +45,8 @@ Cryptocurrency general data
 
 `Coinscious <https://coinscious.io/>`_ Claims to be the "The Most Accurate Cryptocurrency Market Data API."
 
+`LASIIMOV Rug Check API <https://lasiimov.com/developers>`_ – Get a 0–100 rug-risk score with the reasons for any Solana, Base, BSC or Ethereum memecoin. Free, no key.
+
 `Coindar <https://coindar.org/en/api/>`_ Provides an API for fetching events.
 
 `CoinCap <https://docs.coincap.io/>`_ Real-time pricing and market activity API.
