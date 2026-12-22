@@ -97,3 +97,5 @@ Sentiment data APIs
 `Daneel <https://daneel.io/>`_ Provides market news, trending news, volume news, hot news, global sentiment, market sentiment, gainers and losers and more.
 
 `MyCryptoSignal <https://mycryptosignal.com/api/>`_ – Retrieve coin prices, news and the provider's daily direction labels.
+
+`Mooncatcher Wire <https://www.mooncatcherwire.com/>`_ – Live crypto news ranked by market impact, with a free MCP server for AI agents.
