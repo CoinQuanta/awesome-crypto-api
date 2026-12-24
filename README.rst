@@ -65,6 +65,8 @@ Cryptocurrency general data
 
 `PumpFunData <https://pumpfundata.com/>`_ – Download hourly Parquet files of historical Pump.fun trades.
 
+`Public Data Desk x402 <https://git2thechoppa.github.io/public-data-desk-x402/>`_ – Pay-per-call crypto, DeFi and chain-ecosystem data across 186 x402 endpoints, priced in USDC on Base mainnet, with an OpenAPI 3.1 spec, MCP server, Python and TypeScript SDKs.
+
 
 Market structure and derivatives
 --------------------------------
