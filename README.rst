@@ -65,6 +65,8 @@ Cryptocurrency general data
 
 `PumpFunData <https://pumpfundata.com/>`_ – Download hourly Parquet files of historical Pump.fun trades.
 
+`Crypto Papi <https://cryptopapi.dev/>`_ – Get current and historical crypto prices as a median across the exchanges it follows, converted to 170+ fiat currencies with central-bank rates, plus OHLCV candles. Free tier, and an MCP server that works without a key.
+
 
 Market structure and derivatives
 --------------------------------
