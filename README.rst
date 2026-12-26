@@ -65,6 +65,8 @@ Cryptocurrency general data
 
 `PumpFunData <https://pumpfundata.com/>`_ – Download hourly Parquet files of historical Pump.fun trades.
 
+`Bitpont <https://www.bitpont.com/developers/api-reference/#resources>`_ – Compare lending markets and liquidity pools by network, asset, APY and total value locked.
+
 
 Market structure and derivatives
 --------------------------------
