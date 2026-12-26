@@ -65,6 +65,8 @@ Cryptocurrency general data
 
 `PumpFunData <https://pumpfundata.com/>`_ – Download hourly Parquet files of historical Pump.fun trades.
 
+`StrictScore <https://strictscore.com/developers>`_ – Read-only REST API v1 and remote MCP server for 0–100 fundamental scores, dated evidence, risk ratings and post-quantum readiness across 970+ cryptocurrencies (two MCP tools need no API key).
+
 
 Market structure and derivatives
 --------------------------------
