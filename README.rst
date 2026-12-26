@@ -74,6 +74,8 @@ Market structure and derivatives
 
 `CryptoDataAPI <https://cryptodataapi.com/api/docs>`_ – Track derivatives data such as funding rates and open interest.
 
+`AvalonQuant <https://avalonquant.com/developers>`_ – Get liquidations, funding rates and open interest for 100 perpetuals across exchanges, with no key.
+
 
 Portfolio data
 --------------
