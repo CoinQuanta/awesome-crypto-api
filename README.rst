@@ -65,6 +65,8 @@ Cryptocurrency general data
 
 `PumpFunData <https://pumpfundata.com/>`_ – Download hourly Parquet files of historical Pump.fun trades.
 
+`TraderMarketCap <https://tradermarketcap.com/api>`_ – Retrieve prices, market caps and volume for 600+ coins, with a public source URL for each market; free without a key.
+
 
 Market structure and derivatives
 --------------------------------
