@@ -65,6 +65,8 @@ Cryptocurrency general data
 
 `PumpFunData <https://pumpfundata.com/>`_ – Download hourly Parquet files of historical Pump.fun trades.
 
+`CapTicker <https://capticker.com/developers>`_ – Retrieve live prices from 56 exchanges, why each coin moved, Hyperliquid whale positions, liquidation levels and ETF flows. Free REST API and remote MCP server, no key.
+
 
 Market structure and derivatives
 --------------------------------
