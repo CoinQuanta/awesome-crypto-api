@@ -80,6 +80,11 @@ Portfolio data
 `Octav <https://docs.octav.fi/>`_ – Look up wallet holdings and DeFi positions, including staking and liquidity pools.
 
 
+Network fees
+------------
+`Trengy <https://trengy.io/developers>`_ – Get the current rental price of TRON Energy, which covers the network fee of USDT (TRC-20) transfers. The price endpoint needs no key; ordering does.
+
+
 Sentiment data APIs
 -------------------
 `Santiment <https://santiment.net/>`_ 1200+ assets tracked, claims to have the "most accurate updates on daily crypto trends."
