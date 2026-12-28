@@ -74,6 +74,8 @@ Market structure and derivatives
 
 `CryptoDataAPI <https://cryptodataapi.com/api/docs>`_ – Track derivatives data such as funding rates and open interest.
 
+`R7Lab MCP <https://github.com/R7lab/r7lab-mcp-actors>`_ – Zero-key Streamable-HTTP MCP server (18 tools, 15 calls/hr free) and 19 x402 v2 USDC endpoints (Base/Polygon) for token safety verdicts, wallet audits, DeFi yields, DEX trending, gas oracle, stablecoin peg checks, and Kimchi premium spreads.
+
 
 Portfolio data
 --------------
