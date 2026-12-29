@@ -74,6 +74,8 @@ Market structure and derivatives
 
 `CryptoDataAPI <https://cryptodataapi.com/api/docs>`_ – Track derivatives data such as funding rates and open interest.
 
+`PerpHQ <https://perphq.com/en/methodology>`_ – Compare perpetual funding rates across exchanges using timestamped JSON snapshots and an eight-hour normalization formula.
+
 
 Portfolio data
 --------------
