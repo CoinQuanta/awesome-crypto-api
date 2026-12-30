@@ -65,6 +65,8 @@ Cryptocurrency general data
 
 `PumpFunData <https://pumpfundata.com/>`_ – Download hourly Parquet files of historical Pump.fun trades.
 
+`DexPaprika <https://docs.dexpaprika.com/introduction>`_ Query DEX pools, token prices and OHLCV candles across 30+ chains over REST.
+
 
 Market structure and derivatives
 --------------------------------
