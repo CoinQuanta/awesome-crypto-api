@@ -12,6 +12,8 @@ Interested in the markets? Use our two quantitative research tools to discover a
 
 `OpenChainBench <https://openchainbench.com/>`_ – Compare crypto infrastructure using public benchmarks such as bridge latency.
 
+`NoctHost exchange API latency dataset <https://nocthost.com/exchange-latency>`_ - Compare HTTP round-trip times to public exchange APIs by city. Includes CSV data and a measurement script.
+
 
 Cryptocurrency general data
 ---------------------------
